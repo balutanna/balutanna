@@ -3,7 +3,7 @@
 Full-Stack Developer building scalable, AI-powered web applications with **React.js, Node.js, Express.js, Python, and SQL**.
 
 - 🔭 Currently building full-stack & AI-integrated web projects
-- 💼 Completed an online internship at **Blackbuck**
+- 💼 Completed an online internship at **Blackbucks**
 - 🌱 Focused on clean REST APIs, database design, and responsive UIs
 - 📍 Based in Visakhapatnam, India • Open to full-stack developer opportunities
 
@@ -23,5 +23,11 @@ Full-Stack Developer building scalable, AI-powered web applications with **React
 ---
 
 ### 💼 Experience
-- **Intern — Blackbuck** *(Online Internship)*
+- **Intern — Blackbucks** *(Online Internship)*
   - Gained hands-on experience building and debugging full-stack application features.
+
+---
+
+### 📫 Connect With Me
+- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- **Email:** baluganesh45678@gmail.com
